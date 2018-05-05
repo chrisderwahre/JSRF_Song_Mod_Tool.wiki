@@ -1,3 +1,4 @@
 Welcome to the JSRF_Song_Mod_Tool wiki!
 
-Articles:
+Here you can read how to use the Tool corrently and Mod you JSRF!
+Select a `How to` on the `How To:` list and get started!

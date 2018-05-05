@@ -5,9 +5,13 @@ To make the XML File Work it needs to start with this line
 `<?xml version="1.0" encoding="UTF-8"?>`
 
 to work, to open open the 2nd line with 
+
 `<Config>`
+
 and the last line
+
 `</Config>`
+
 in between these lines you can use these options:
 `<XBoxIP>XBox IP Here</XBoxIP>` for Settings the XBox IP
 

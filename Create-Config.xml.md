@@ -13,6 +13,7 @@ and the last line
 `</Config>`
 
 in between these lines you can use these options:
+
 `<XBoxIP>XBox IP Here</XBoxIP>` for Settings the XBox IP
 
 `<XBoxPort>XBox Port Here</XBoxPort>` for Settings the XBox Port (the default is `21`)

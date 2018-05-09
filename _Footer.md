@@ -1,0 +1,1 @@
+[Wiki](https://github.com/chrisderwahre/JSRF_Song_Mod_Tool/wiki) and [Code](https://github.com/chrisderwahre/JSRF_Song_Mod_Tool) by ChrisderWahre 2018. 

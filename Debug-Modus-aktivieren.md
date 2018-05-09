@@ -1,6 +1,6 @@
 Wie aktiviere ich den Debug Modus / die Debug Konsole (BETA)?
 
-Create a `Config.xml` with [this](https://github.com/chrisderwahre/JSRF_Song_Mod_Tool/wiki/Create-Config.xml) tutorial and you are ready to go.
+Erstelle eine `Config.xml` mit [dem](https://github.com/chrisderwahre/JSRF_Song_Mod_Tool/wiki/Erstelle-eine-Config.xml) tutorial und du kannst los legen.
 
 Als erstes öffne `Config.xml` ein einem Editor deiner wahl, 
 

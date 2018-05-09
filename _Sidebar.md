@@ -14,4 +14,4 @@
 
 [Erstelle eine Config.xml](https://github.com/chrisderwahre/JSRF_Song_Mod_Tool/wiki/Erstelle-eine-Config.xml)
 
-[Debug Modus aktivieren]()
+[Debug Modus aktivieren](https://github.com/chrisderwahre/JSRF_Song_Mod_Tool/wiki/Debug-Modus-aktivieren)

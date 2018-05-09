@@ -12,6 +12,6 @@
 
 [Wie man Songs modded](https://github.com/chrisderwahre/JSRF_Song_Mod_Tool/wiki/Wie-man-Songs-modded) 
 
-[Erstelle eine Config.xml]()
+[Erstelle eine Config.xml](https://github.com/chrisderwahre/JSRF_Song_Mod_Tool/wiki/Erstelle-eine-Config.xml)
 
 [Debug Modus aktivieren]()

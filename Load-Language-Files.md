@@ -12,3 +12,5 @@ Everyone can help translating the Tool into multiple Languages, things you can d
 Here are example and working language files:
 - [German](https://mega.nz/#!lTRlVBQS!_TpIyUNfVhUVgETlAw4W2TJvdAcr1BWVu9XYQvkqqS8)
 
+and rename the `German.xml` to `lang.xml` to get it to work.
+
